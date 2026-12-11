@@ -10,8 +10,8 @@ public class AuthService {
     private static final int MAX_FAILS = 3;
     private static final long LOCK_MS = 5L * 60L * 1000L;
     // Made with PasswordHashTool. To change the password, run it and paste the new SALT and HASH here.
-    private static final String MANAGER_SALT = "9b1f3c7e2a4d6b8f0e1c3a5d7f9b2e4c";
-    private static final String MANAGER_HASH = "9c42526a7c264afbf24200e2b2888bc2ff9e45e9a0ad9c66a2de8e834fb4bfe5";
+    private static final String MANAGER_SALT = "7ab1b224599fad6bf271360208488de9";
+    private static final String MANAGER_HASH = "5e557a25d9fb20d11898a98e297792ffd44e952fbc066bc628b49f5ae53d3380";
     private static final String WEB_SALT = "e7d2edbeb3b8ee0ee839da72615e6746";
     private static final String WEB_HASH = "dc6b975ea4eb46f736fbc9c9a9ff226643390e9f7dba02120ba09e863cc6ba5f";
     private static final String DUMMY_SALT = "0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f";
