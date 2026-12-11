@@ -1,6 +1,0 @@
-AM-101	Amazonia Oud	Oud	40	60	80
-AM-102	Amazonia Amber	Amber	30	50	70
-AM-103	Amazonia Rose	Rose	55	70	90
-AM-104	Amazonia Vanilla	Vanilla	20	30	40
-AM-105	Amazonia Musk	Musk	15	25	35
-AM-106	Amazonia Citrus	Citrus	60	80	100
